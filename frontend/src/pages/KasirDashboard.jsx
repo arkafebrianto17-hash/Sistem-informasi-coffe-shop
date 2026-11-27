@@ -11,6 +11,8 @@ export default function KasirDashboard() {
   const [tables, setTables] = useState([]);
   const [unpaidOrders, setUnpaidOrders] = useState([]);
   const [loading, setLoading] = useState(true);
+  const [tableError, setTableError] = useState('');
+  const [updatingTableId, setUpdatingTableId] = useState(null);
 
   async function loadData() {
     try {
@@ -29,6 +31,28 @@ export default function KasirDashboard() {
   useEffect(() => {
     loadData();
   }, []);
+
+  async function toggleTableStatus(table) {
+    const nextStatus = table.status_meja === 'Tersedia' ? 'Terisi' : 'Tersedia';
+    setTableError('');
+    setUpdatingTableId(table.id_meja);
+
+    try {
+      await apiRequest(`/api/meja/${table.id_meja}/status`, {
+        method: 'PATCH',
+        body: { status_meja: nextStatus },
+      });
+      setTables((current) =>
+        current.map((item) =>
+          item.id_meja === table.id_meja ? { ...item, status_meja: nextStatus } : item
+        )
+      );
+    } catch (err) {
+      setTableError(err.message || 'Gagal mengubah status meja.');
+    } finally {
+      setUpdatingTableId(null);
+    }
+  }
 
   const quickActions = [
     {
@@ -98,6 +122,11 @@ export default function KasirDashboard() {
       <div className="grid grid-cols-1 xl:grid-cols-12 gap-6">
         {/* Status Meja */}
         <div className="xl:col-span-7 bg-[#FCF9F5] border border-[#E2CCB5] rounded-2xl p-5 shadow-sm">
+          {tableError && (
+            <div role="alert" className="mb-4 rounded-xl border border-rose-200 bg-rose-50 px-3 py-2 text-sm text-rose-700">
+              {tableError}
+            </div>
+          )}
           <div className="flex items-center justify-between mb-4">
             <h4 className="font-bold text-base text-[#2B1810] border-l-4 border-[#6D1D26] pl-2.5">
               Status Meja
@@ -129,6 +158,23 @@ export default function KasirDashboard() {
                   >
                     {mj.status_meja}
                   </span>
+                  <button
+                    type="button"
+                    onClick={() => toggleTableStatus(mj)}
+                    disabled={updatingTableId !== null}
+                    aria-label={`Tandai ${mj.nomor_meja} ${terisi ? 'tersedia' : 'terisi'}`}
+                    className={`mt-2 w-full rounded-lg px-2 py-1.5 text-[11px] font-semibold transition-colors disabled:cursor-wait disabled:opacity-60 ${
+                      terisi
+                        ? 'border border-emerald-200 bg-white text-emerald-800 hover:bg-emerald-100'
+                        : 'border border-[#6D1D26]/20 bg-white text-[#6D1D26] hover:bg-[#F7EFE5]'
+                    }`}
+                  >
+                    {updatingTableId === mj.id_meja
+                      ? 'Menyimpan…'
+                      : terisi
+                        ? 'Tandai Tersedia'
+                        : 'Tandai Terisi'}
+                  </button>
                 </div>
               );
             })}
