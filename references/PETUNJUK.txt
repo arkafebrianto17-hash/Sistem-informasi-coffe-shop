@@ -1,0 +1,16 @@
+BIANCONERO - REFERENSI UI/UX UNTUK GOOGLE ANTIGRAVITY
+
+Isi folder:
+01-04: Referensi mockup UI/UX yang dihasilkan sebagai konsep.
+05: Konsep banner visual.
+06: Foto banner asli dari pengguna.
+07-08: Foto menu asli dari pengguna.
+
+Cara menggunakan:
+1. Ekstrak folder BIANCONERO_references.
+2. Letakkan folder ini di dalam folder proyek BIANCONERO.
+3. Di Antigravity, buka folder proyek tersebut.
+4. Minta Agent membaca semua gambar di folder references dan jadikan sebagai acuan.
+
+Catatan: mockup adalah referensi visual, bukan kode website. Gunakan banner dan foto menu asli
+sebagai sumber identitas dan data produk. Periksa kembali teks/harga menu dari foto asli.

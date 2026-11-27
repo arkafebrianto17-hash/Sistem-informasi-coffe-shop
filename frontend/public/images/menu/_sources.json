@@ -1,0 +1,407 @@
+[
+  {
+    "id_menu": 1,
+    "nama_menu": "Kopi Bianconero",
+    "file": "bianconero-coffee/kopi-bianconero.jpg",
+    "pexels_photo_id": 12821515,
+    "photographer_page": "https://www.pexels.com/photo/espresso-and-latte-on-table-12821515/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 2,
+    "nama_menu": "Kopi Jessika",
+    "file": "bianconero-coffee/kopi-jessika.jpg",
+    "pexels_photo_id": 21815130,
+    "photographer_page": "https://www.pexels.com/photo/coffee-cup-on-table-21815130/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 3,
+    "nama_menu": "Es Kopi Bianco",
+    "file": "bianconero-coffee/es-kopi-bianco.jpg",
+    "pexels_photo_id": 6769487,
+    "photographer_page": "https://www.pexels.com/photo/a-glass-of-iced-coffee-6769487/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 4,
+    "nama_menu": "Es Kopi Susu Gula Semut",
+    "file": "bianconero-coffee/es-kopi-susu-gula-semut.jpg",
+    "pexels_photo_id": 31939227,
+    "photographer_page": "https://www.pexels.com/photo/chilled-iced-latte-beverage-on-rustic-surface-31939227/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 5,
+    "nama_menu": "V60",
+    "file": "bianconero-coffee/v60.jpg",
+    "pexels_photo_id": 36893720,
+    "photographer_page": "https://www.pexels.com/photo/v60-pour-over-coffee-brewing-on-kitchen-scale-36893720/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 6,
+    "nama_menu": "Syphone Brew",
+    "file": "bianconero-coffee/syphone-brew.jpg",
+    "pexels_photo_id": 22884709,
+    "photographer_page": "https://www.pexels.com/photo/close-up-of-a-coffee-siphon-22884709/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 7,
+    "nama_menu": "Kopi Susu Gula Semut (Bottle)",
+    "file": "bianconero-coffee/kopi-susu-gula-semut-bottle.jpg",
+    "pexels_photo_id": 14537190,
+    "photographer_page": "https://www.pexels.com/photo/close-up-of-bottles-with-cold-brew-coffee-14537190/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 8,
+    "nama_menu": "Cappucino Hot/Ice",
+    "file": "bianconero-coffee/cappucino-hot-ice.jpg",
+    "pexels_photo_id": 34651089,
+    "photographer_page": "https://www.pexels.com/photo/artistic-cappuccino-with-latte-art-in-textured-mug-34651089/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 9,
+    "nama_menu": "Coffee Lattee Hot/Ice",
+    "file": "bianconero-coffee/coffee-lattee-hot-ice.jpg",
+    "pexels_photo_id": 9501606,
+    "photographer_page": "https://www.pexels.com/photo/latte-on-ceramic-cup-9501606/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 10,
+    "nama_menu": "Cappucino/Latte Hot/Ice (Vanila, Caramel, Hazelnut)",
+    "file": "bianconero-coffee/cappucino-latte-hot-ice-vanila-caramel-hazelnut.jpg",
+    "pexels_photo_id": 7593823,
+    "photographer_page": "https://www.pexels.com/photo/close-up-photo-of-an-espresso-drink-with-latte-art-near-coffee-beans-7593823/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 11,
+    "nama_menu": "Coffee Mocha Hot/Ice",
+    "file": "bianconero-coffee/coffee-mocha-hot-ice.jpg",
+    "pexels_photo_id": 23695268,
+    "photographer_page": "https://www.pexels.com/photo/glass-of-coffee-on-a-wooden-table-23695268/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 12,
+    "nama_menu": "Avocado Coffee/Milk",
+    "file": "bianconero-coffee/avocado-coffee-milk.jpg",
+    "pexels_photo_id": 11009209,
+    "photographer_page": "https://www.pexels.com/photo/avocado-milk-shake-in-glass-with-straw-11009209/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 13,
+    "nama_menu": "Kopi Hitam",
+    "file": "black-coffee/kopi-hitam.jpg",
+    "pexels_photo_id": 4349777,
+    "photographer_page": "https://www.pexels.com/photo/white-ceramic-mug-on-brown-wooden-table-4349777/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 14,
+    "nama_menu": "Americano",
+    "file": "black-coffee/americano.jpg",
+    "pexels_photo_id": 27874915,
+    "photographer_page": "https://www.pexels.com/photo/a-cup-of-coffee-on-a-wooden-table-27874915/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 15,
+    "nama_menu": "Espreso",
+    "file": "black-coffee/espreso.jpg",
+    "pexels_photo_id": 30349793,
+    "photographer_page": "https://www.pexels.com/photo/close-up-of-double-espresso-pouring-in-cups-30349793/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 16,
+    "nama_menu": "Double Espreso",
+    "file": "black-coffee/double-espreso.jpg",
+    "pexels_photo_id": 28935721,
+    "photographer_page": "https://www.pexels.com/photo/close-up-of-espresso-in-glass-cup-outdoors-28935721/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 17,
+    "nama_menu": "Sweet Ice Americano",
+    "file": "black-coffee/sweet-ice-americano.jpg",
+    "pexels_photo_id": 19490328,
+    "photographer_page": "https://www.pexels.com/photo/iced-coffee-on-table-19490328/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 18,
+    "nama_menu": "Lemon Squash",
+    "file": "non-coffee/lemon-squash.jpg",
+    "pexels_photo_id": 16411715,
+    "photographer_page": "https://www.pexels.com/photo/drink-with-lemon-16411715/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 19,
+    "nama_menu": "Manggo Squash",
+    "file": "non-coffee/manggo-squash.jpg",
+    "pexels_photo_id": 14930479,
+    "photographer_page": "https://www.pexels.com/photo/mango-cocktail-with-a-slice-of-mango-on-the-side-14930479/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 20,
+    "nama_menu": "Yuki Mojito",
+    "file": "non-coffee/yuki-mojito.jpg",
+    "pexels_photo_id": 37662776,
+    "photographer_page": "https://www.pexels.com/photo/refreshing-mojito-cocktail-with-fresh-mint-and-lime-37662776/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 21,
+    "nama_menu": "Ice Tea Bianco",
+    "file": "non-coffee/ice-tea-bianco.jpg",
+    "pexels_photo_id": 792613,
+    "photographer_page": "https://www.pexels.com/photo/lemon-iced-tea-with-lemon-fruits-792613/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 22,
+    "nama_menu": "Matcha",
+    "file": "non-coffee/matcha.jpg",
+    "pexels_photo_id": 29173450,
+    "photographer_page": "https://www.pexels.com/photo/refreshing-iced-matcha-latte-in-elegant-glass-29173450/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 23,
+    "nama_menu": "Lemon Tea",
+    "file": "non-coffee/lemon-tea.jpg",
+    "pexels_photo_id": 11051719,
+    "photographer_page": "https://www.pexels.com/photo/iced-tea-with-lemon-standing-on-table-in-cafe-11051719/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 24,
+    "nama_menu": "Lychee Tea",
+    "file": "non-coffee/lychee-tea.jpg",
+    "pexels_photo_id": 32002921,
+    "photographer_page": "https://www.pexels.com/photo/refreshing-iced-tea-with-lychee-and-mint-garnish-32002921/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 25,
+    "nama_menu": "Chocolatte Hot/Ice",
+    "file": "non-coffee/chocolatte-hot-ice.jpg",
+    "pexels_photo_id": 13694988,
+    "photographer_page": "https://www.pexels.com/photo/close-up-shot-of-hot-chocolate-drink-13694988/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 26,
+    "nama_menu": "Milo",
+    "file": "non-coffee/milo.jpg",
+    "pexels_photo_id": 1700859,
+    "photographer_page": "https://www.pexels.com/photo/close-up-photo-of-glass-mug-filled-with-chocolate-drink-1700859/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 27,
+    "nama_menu": "Hot Tea",
+    "file": "non-coffee/hot-tea.jpg",
+    "pexels_photo_id": 5946743,
+    "photographer_page": "https://www.pexels.com/photo/mug-of-tea-on-table-in-sunlight-5946743/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 28,
+    "nama_menu": "Coockies & Cream",
+    "file": "non-coffee/coockies-cream.jpg",
+    "pexels_photo_id": 32972553,
+    "photographer_page": "https://www.pexels.com/photo/creamy-milkshake-with-cookie-and-whipped-cream-32972553/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 29,
+    "nama_menu": "Taro Latte",
+    "file": "non-coffee/taro-latte.jpg",
+    "pexels_photo_id": 5335709,
+    "photographer_page": "https://www.pexels.com/photo/taro-milk-tea-in-clear-glass-5335709/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 30,
+    "nama_menu": "Coconut Latte",
+    "file": "non-coffee/coconut-latte.jpg",
+    "pexels_photo_id": 4294726,
+    "photographer_page": "https://www.pexels.com/photo/a-glass-of-coffee-near-the-fresh-coconut-4294726/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 31,
+    "nama_menu": "Chips Frappe",
+    "file": "non-coffee/chips-frappe.jpg",
+    "pexels_photo_id": 23708982,
+    "photographer_page": "https://www.pexels.com/photo/delicious-frappe-with-whipped-cream-23708982/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 32,
+    "nama_menu": "Kentang",
+    "file": "bianco-snack/kentang.jpg",
+    "pexels_photo_id": 4109234,
+    "photographer_page": "https://www.pexels.com/photo/close-up-photo-of-french-fries-4109234/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 33,
+    "nama_menu": "Nugget",
+    "file": "bianco-snack/nugget.jpg",
+    "pexels_photo_id": 20535804,
+    "photographer_page": "https://www.pexels.com/photo/nuggets-with-sauce-on-a-plate-20535804/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 34,
+    "nama_menu": "Sosis",
+    "file": "bianco-snack/sosis.jpg",
+    "pexels_photo_id": 8508108,
+    "photographer_page": "https://www.pexels.com/photo/sausages-on-a-metal-tray-8508108/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 35,
+    "nama_menu": "Bianco Mix",
+    "file": "bianco-snack/bianco-mix.jpg",
+    "pexels_photo_id": 37142269,
+    "photographer_page": "https://www.pexels.com/photo/assorted-indonesian-fried-snacks-in-basket-37142269/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 36,
+    "nama_menu": "Pisang Goreng Sambal",
+    "file": "bianco-snack/pisang-goreng-sambal.jpg",
+    "pexels_photo_id": 35215468,
+    "photographer_page": "https://www.pexels.com/photo/fried-banana-fritters-on-plate-with-dipping-sauce-35215468/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 37,
+    "nama_menu": "Pisang Goreng Coklat Keju",
+    "file": "bianco-snack/pisang-goreng-coklat-keju.jpg",
+    "pexels_photo_id": 30628693,
+    "photographer_page": "https://www.pexels.com/photo/appetizing-banana-fritters-with-caramel-drizzle-30628693/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 38,
+    "nama_menu": "Ubi Goreng",
+    "file": "bianco-snack/ubi-goreng.jpg",
+    "pexels_photo_id": 33755328,
+    "photographer_page": "https://www.pexels.com/photo/delicious-sweet-potato-fries-on-artistic-table-33755328/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 39,
+    "nama_menu": "Roti Kompiang",
+    "file": "bianco-snack/roti-kompiang.jpg",
+    "pexels_photo_id": 30537815,
+    "photographer_page": "https://www.pexels.com/photo/close-up-of-freshly-baked-bread-rolls-30537815/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 40,
+    "nama_menu": "Internet (Indomie Telur Kornet)",
+    "file": "bianco-snack/internet-indomie-telur-kornet.jpg",
+    "pexels_photo_id": 8395783,
+    "photographer_page": "https://www.pexels.com/photo/close-up-shot-of-stir-fried-noodles-with-fried-egg-on-top-8395783/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 41,
+    "nama_menu": "Inter (Indomie Telur)",
+    "file": "bianco-snack/inter-indomie-telur.jpg",
+    "pexels_photo_id": 37106132,
+    "photographer_page": "https://www.pexels.com/photo/spicy-indonesian-mi-goreng-with-kerupuk-37106132/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 42,
+    "nama_menu": "Tante Mio (Tanpa Telur Indomie Doank)",
+    "file": "bianco-snack/tante-mio-tanpa-telur-indomie-doank.jpg",
+    "pexels_photo_id": 33312313,
+    "photographer_page": "https://www.pexels.com/photo/delicious-bowl-of-instant-ramen-noodles-on-dark-table-33312313/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 43,
+    "nama_menu": "Nasi Goreng",
+    "file": "bianco-snack/nasi-goreng.jpg",
+    "pexels_photo_id": 37173549,
+    "photographer_page": "https://www.pexels.com/id-id/foto/nasi-goreng-indonesia-dengan-sisi-37173549/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 44,
+    "nama_menu": "Nasi Telur Sambal Teri",
+    "file": "bianco-snack/nasi-telur-sambal-teri.jpg",
+    "pexels_photo_id": 32938733,
+    "photographer_page": "https://www.pexels.com/id-id/foto/nasi-goreng-indonesia-dengan-telur-dan-kerupuk-32938733/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  },
+  {
+    "id_menu": 45,
+    "nama_menu": "Nasi Gandul",
+    "file": "bianco-snack/nasi-gandul.jpg",
+    "pexels_photo_id": 37134625,
+    "photographer_page": "https://www.pexels.com/photo/traditional-indonesian-beef-soup-with-fresh-herbs-37134625/",
+    "license": "https://www.pexels.com/license/",
+    "note": "Foto stok representatif; bukan foto penyajian produk Bianconero."
+  }
+]
