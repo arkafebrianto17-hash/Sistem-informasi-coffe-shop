@@ -1,7 +1,11 @@
 const fs = require('fs');
+const os = require('os');
 const path = require('path');
 
-const MENU_UPLOAD_DIR = path.join(__dirname, '../../uploads/menu');
+const IS_NETLIFY = process.env.NETLIFY === 'true';
+const MENU_UPLOAD_DIR = IS_NETLIFY
+  ? path.join(os.tmpdir(), 'bianconero-uploads', 'menu')
+  : path.join(__dirname, '../../uploads/menu');
 const MENU_ASSET_DIR = path.join(__dirname, '../../../frontend/public/images/menu');
 
 function toSlug(value) {
@@ -19,10 +23,10 @@ function ensureMenuUploadDir() {
   }
 }
 
-function getMenuPhotoUrl(idMenu, namaMenu, kategori) {
+async function getMenuPhotoUrl(idMenu, namaMenu, kategori) {
   ensureMenuUploadDir();
   const files = fs.readdirSync(MENU_UPLOAD_DIR);
-  const match = files.find((f) => f.startsWith(`menu_${idMenu}.`));
+  const match = files.find((file) => file.startsWith(`menu_${idMenu}.`));
   if (match) return `/uploads/menu/${match}`;
 
   const categorySlug = toSlug(kategori);
@@ -36,7 +40,14 @@ function getMenuPhotoUrl(idMenu, namaMenu, kategori) {
   return null;
 }
 
-function removeMenuPhotos(idMenu) {
+async function saveMenuPhoto(idMenu, ext, buffer) {
+  ensureMenuUploadDir();
+  await removeMenuPhotos(idMenu);
+  const safeExt = String(ext || '.jpg').toLowerCase();
+  fs.writeFileSync(path.join(MENU_UPLOAD_DIR, `menu_${idMenu}${safeExt}`), buffer);
+}
+
+async function removeMenuPhotos(idMenu) {
   ensureMenuUploadDir();
   const files = fs.readdirSync(MENU_UPLOAD_DIR);
   for (const file of files) {
@@ -51,4 +62,5 @@ module.exports = {
   ensureMenuUploadDir,
   getMenuPhotoUrl,
   removeMenuPhotos,
+  saveMenuPhoto,
 };

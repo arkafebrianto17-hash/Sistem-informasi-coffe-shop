@@ -1,0 +1,11 @@
+[build]
+  base = "."
+  command = "npm ci --prefix frontend && npm run build --prefix frontend && npm ci --prefix backend"
+  publish = "frontend/dist"
+
+[build.environment]
+  NODE_VERSION = "24"
+
+[server]
+  region = "fra"
+  includedFiles = ["frontend/dist/**", "database/schema.sql", "backend/uploads/**"]

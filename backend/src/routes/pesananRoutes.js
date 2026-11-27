@@ -21,14 +21,16 @@ async function hydrateOrders(orders) {
   );
 
   const byOrder = new Map();
-  for (const d of details) {
+  const hydratedDetails = await Promise.all(details.map(async (d) => ({
+    ...d,
+    foto_url: await getMenuPhotoUrl(d.id_menu, d.nama_menu, d.kategori),
+    harga_saat_pesan: Number(d.harga_saat_pesan),
+    subtotal: Number(d.subtotal),
+  })));
+
+  for (const d of hydratedDetails) {
     if (!byOrder.has(d.id_pesanan)) byOrder.set(d.id_pesanan, []);
-    byOrder.get(d.id_pesanan).push({
-      ...d,
-      foto_url: getMenuPhotoUrl(d.id_menu, d.nama_menu, d.kategori),
-      harga_saat_pesan: Number(d.harga_saat_pesan),
-      subtotal: Number(d.subtotal),
-    });
+    byOrder.get(d.id_pesanan).push(d);
   }
 
   return orders.map((o) => {
