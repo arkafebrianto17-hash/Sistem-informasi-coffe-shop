@@ -1,14 +1,13 @@
 const express = require('express');
 const path = require('path');
-const fs = require('fs');
 const multer = require('multer');
 const pool = require('../config/db');
 const { authenticate, authorizeRoles } = require('../middleware/auth');
 const {
-  MENU_UPLOAD_DIR,
   ensureMenuUploadDir,
   getMenuPhotoUrl,
   removeMenuPhotos,
+  saveMenuPhoto,
 } = require('../utils/menuMedia');
 
 const router = express.Router();
@@ -17,16 +16,8 @@ const VALID_STATUS = ['Aktif', 'Nonaktif'];
 
 ensureMenuUploadDir();
 
-const storage = multer.diskStorage({
-  destination: (_req, _file, cb) => cb(null, MENU_UPLOAD_DIR),
-  filename: (_req, file, cb) => {
-    const ext = path.extname(file.originalname || '.jpg').toLowerCase() || '.jpg';
-    cb(null, `tmp_${Date.now()}${ext}`);
-  },
-});
-
 const upload = multer({
-  storage,
+  storage: multer.memoryStorage(),
   limits: { fileSize: 3 * 1024 * 1024 },
   fileFilter: (_req, file, cb) => {
     const allowed = ['.jpg', '.jpeg', '.png', '.webp'];
@@ -38,11 +29,11 @@ const upload = multer({
   },
 });
 
-function attachPhoto(row) {
+async function attachPhoto(row) {
   return {
     ...row,
     harga_jual: Number(row.harga_jual),
-    foto_url: getMenuPhotoUrl(row.id_menu, row.nama_menu, row.kategori),
+    foto_url: await getMenuPhotoUrl(row.id_menu, row.nama_menu, row.kategori),
   };
 }
 
@@ -68,7 +59,7 @@ router.get('/', async (req, res) => {
 
     sql += ' ORDER BY FIELD(kategori, "Bianconero Coffee", "Black Coffee", "Non Coffee", "Bianco Snack"), id_menu ASC';
     const [rows] = await pool.query(sql, params);
-    res.json(rows.map(attachPhoto));
+    res.json(await Promise.all(rows.map(attachPhoto)));
   } catch (err) {
     console.error('Get menu error:', err);
     res.status(500).json({ message: 'Gagal mengambil data menu.' });
@@ -82,19 +73,15 @@ router.post('/', authenticate, authorizeRoles('ADMIN'), upload.single('foto'), a
     const harga = Number(harga_jual);
 
     if (!nama_menu || !nama_menu.trim()) {
-      if (req.file) fs.unlinkSync(req.file.path);
       return res.status(400).json({ message: 'Nama menu wajib diisi.' });
     }
     if (!VALID_KATEGORI.includes(kategori)) {
-      if (req.file) fs.unlinkSync(req.file.path);
       return res.status(400).json({ message: 'Kategori menu tidak valid.' });
     }
     if (Number.isNaN(harga) || harga < 0) {
-      if (req.file) fs.unlinkSync(req.file.path);
       return res.status(400).json({ message: 'Harga jual tidak boleh negatif.' });
     }
     if (!VALID_STATUS.includes(status_menu)) {
-      if (req.file) fs.unlinkSync(req.file.path);
       return res.status(400).json({ message: 'Status menu tidak valid.' });
     }
 
@@ -106,17 +93,15 @@ router.post('/', authenticate, authorizeRoles('ADMIN'), upload.single('foto'), a
 
     if (req.file) {
       const ext = path.extname(req.file.originalname || '.jpg').toLowerCase() || '.jpg';
-      removeMenuPhotos(idMenu);
-      fs.renameSync(req.file.path, path.join(MENU_UPLOAD_DIR, `menu_${idMenu}${ext}`));
+      await saveMenuPhoto(idMenu, ext, req.file.buffer, req.file.mimetype);
     }
 
     const [rows] = await pool.query(
       'SELECT id_menu, nama_menu, kategori, harga_jual, status_menu FROM Menu WHERE id_menu = ?',
       [idMenu]
     );
-    res.status(201).json(attachPhoto(rows[0]));
+    res.status(201).json(await attachPhoto(rows[0]));
   } catch (err) {
-    if (req.file && fs.existsSync(req.file.path)) fs.unlinkSync(req.file.path);
     console.error('Create menu error:', err);
     res.status(500).json({ message: err.message || 'Gagal menambah menu.' });
   }
@@ -128,7 +113,6 @@ router.put('/:id', authenticate, authorizeRoles('ADMIN'), upload.single('foto'),
     const idMenu = Number(req.params.id);
     const [existing] = await pool.query('SELECT * FROM Menu WHERE id_menu = ?', [idMenu]);
     if (!existing.length) {
-      if (req.file) fs.unlinkSync(req.file.path);
       return res.status(404).json({ message: 'Menu tidak ditemukan.' });
     }
 
@@ -136,19 +120,15 @@ router.put('/:id', authenticate, authorizeRoles('ADMIN'), upload.single('foto'),
     const harga = Number(harga_jual);
 
     if (!nama_menu || !nama_menu.trim()) {
-      if (req.file) fs.unlinkSync(req.file.path);
       return res.status(400).json({ message: 'Nama menu wajib diisi.' });
     }
     if (!VALID_KATEGORI.includes(kategori)) {
-      if (req.file) fs.unlinkSync(req.file.path);
       return res.status(400).json({ message: 'Kategori menu tidak valid.' });
     }
     if (Number.isNaN(harga) || harga < 0) {
-      if (req.file) fs.unlinkSync(req.file.path);
       return res.status(400).json({ message: 'Harga jual tidak boleh negatif.' });
     }
     if (!VALID_STATUS.includes(status_menu)) {
-      if (req.file) fs.unlinkSync(req.file.path);
       return res.status(400).json({ message: 'Status menu tidak valid.' });
     }
 
@@ -159,17 +139,15 @@ router.put('/:id', authenticate, authorizeRoles('ADMIN'), upload.single('foto'),
 
     if (req.file) {
       const ext = path.extname(req.file.originalname || '.jpg').toLowerCase() || '.jpg';
-      removeMenuPhotos(idMenu);
-      fs.renameSync(req.file.path, path.join(MENU_UPLOAD_DIR, `menu_${idMenu}${ext}`));
+      await saveMenuPhoto(idMenu, ext, req.file.buffer, req.file.mimetype);
     }
 
     const [rows] = await pool.query(
       'SELECT id_menu, nama_menu, kategori, harga_jual, status_menu FROM Menu WHERE id_menu = ?',
       [idMenu]
     );
-    res.json(attachPhoto(rows[0]));
+    res.json(await attachPhoto(rows[0]));
   } catch (err) {
-    if (req.file && fs.existsSync(req.file.path)) fs.unlinkSync(req.file.path);
     console.error('Update menu error:', err);
     res.status(500).json({ message: err.message || 'Gagal memperbarui menu.' });
   }
@@ -194,7 +172,7 @@ router.delete('/:id', authenticate, authorizeRoles('ADMIN'), async (req, res) =>
       return res.status(404).json({ message: 'Menu tidak ditemukan.' });
     }
 
-    removeMenuPhotos(idMenu);
+    await removeMenuPhotos(idMenu);
     res.json({ message: 'Menu berhasil dihapus.' });
   } catch (err) {
     console.error('Delete menu error:', err);

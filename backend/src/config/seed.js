@@ -60,7 +60,8 @@ const MENU_ITEMS = [
 ];
 
 async function initDatabase({ closeAfter = true } = {}) {
-  const seedDemoData = process.env.NODE_ENV !== 'production' || process.env.SEED_DEMO_DATA === 'true';
+  const isProduction = process.env.NODE_ENV === 'production' || process.env.NETLIFY === 'true';
+  const seedDemoData = !isProduction || process.env.SEED_DEMO_DATA === 'true';
   const conn = await mysql.createConnection({
     host: process.env.DB_HOST || '127.0.0.1',
     port: Number(process.env.DB_PORT || 3306),
